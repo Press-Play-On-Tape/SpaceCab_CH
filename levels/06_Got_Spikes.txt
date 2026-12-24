@@ -1,0 +1,22 @@
+name: Got Spikes?
+cab: 32, 21
+fuel: 200
+fares: 1
+gate: 0
+customers: RRL
+
+MMMMMMMMMMMMMMSGGGGSMMMMMMMMMMMMMM
+M........MM^^^S....S^^^^^^^^^^MMMM
+M.........M...^....^..........^MMM
+M!====....M=...................MMM
+MSSSSS....MM=.........!==......MMM
+M.........MMM=........SSS==....MMM
+M........=MMMM~~~~~~~MMMMSS=....MM
+M...=====SMMMMvvvvvvvMMMMMMS....MM
+M...SSSSSMM^^^^^^^^^MMMMMMMM....MM
+M....................MMMMMM....=MM
+M.............................=SMM
+M.........=!===F====.........=SMMM
+MvvvvvvvvvSSSSSSSSSS=.......=SMMMM
+MSSSSSSSSSMMMMMMMMMMSvvvvvvvSMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM

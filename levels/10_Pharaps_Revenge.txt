@@ -1,0 +1,22 @@
+name: Pharaps Revenge
+cab: 128, 13
+fuel: 200
+fares: 4
+gate: 600
+customers: LLLRR
+
+MMMMMMMMMMMMMMSGGGGGSMMMMMMMMMMMMM
+..................................
+..................................
+,!,,,,,,.......RRRRR......,/,,,,F,
+PPPPPPPR......R.....R.....RPPPPPPP
+RRRRRRR......R..D.D..R.....RRRRRRR
+R.....G......R.DD.DD.R.....G....RR
+R.....G......R.DD.DD.R.....G.....R
+R.....G......R..D.D..R.....G.....R
+R....RRRRR....R.....R....RRRR....R
+R....R........R.R.R.R.......R....R
+R....R........R.R.R.R.......R....R
+R....R........RRRRRRR.......R....R
+R,!,,R=!==================!=R,,!,R
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR

@@ -1,0 +1,22 @@
+name: Friendly Invader
+cab: 40, 21
+fuel: 200
+fares: 4
+gate: 600
+customers: RRLL
+
+MMMMMMMMMMMMMMSGGGSMMMMMMMMMMMMMMM
+M......................MMMMMMMMMMM
+M.......................MMMMMMMMMM
+M!=====.....D.....D...........MMMM
+MSSSSSS......D...D..............MM
+M^^^^^^.....DDDDDDD..............M
+M..........DD.DDD.DD.............M
+M.........DDDDDDDDDDD....!===....M
+M=F=......D.DDDDDDD.D....SSSSGGGGM
+MSSS......D.D.....D.D....S^^^....M
+M^^^.........DD.DD.......S.......M
+M.......................MS.......M
+M......MM.............MMMS.......M
+M=!====MMS=====/=====SMMMS=!=====M
+MSSSSSSMMSSSSSSSSSSSSSMMMSSSSSSSSM

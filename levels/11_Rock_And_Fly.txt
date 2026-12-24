@@ -1,0 +1,22 @@
+name: Rock And Fly
+cab: 200, 53
+fuel: 200
+fares: 4
+gate: 600
+customers: RLLL
+
+RRRRRRRRRRRRRRRRRRRRSSSRRRRRSGGGGS
+RR^^^^R.........R~~S./.S~~~R......
+R^...............RRR...RRRRRR....R
+R..........................RR....R
+R................................R
+R.....,....!,,,.................,R
+R....,R,...PPPP.................RR
+RGGGGRRR...RRRR.........,,,,,!,,RR
+R,...RRR...^^^^...,.....PPPPPPPPRR
+RR....RR..........RGGGGGRRRRRRRRRR
+RR.....R,.........R.....^^^^^^^RRR
+RR.....RR.........R,............RR
+RR.....RR==F==....RR............RR
+RR,,,,!RRMSSSM,,,,RR,,,,,,,!,,,RRR
+RRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRRR

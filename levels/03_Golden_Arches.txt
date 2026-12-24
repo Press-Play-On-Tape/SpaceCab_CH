@@ -1,0 +1,22 @@
+name: Golden Arches
+cab: 24, 93
+fuel: 200
+fares: 4
+gate: 600
+customers: LLLR
+
+MMMMMMMMMMMMMMSGGGGSMMMMMMMM.D.D.M
+............................D.D.D.
+............................D.D.D.
+..D.D..........==F=........D.....D
+.D.D.D.........SSSS.......=D=====D
+.D.D.D....................SSSSSSSS
+D.....D...........................
+D=====D=..........................
+SSSSSSSS.......=!==.......=!======
+...............SSSS.......MMMMMMMM
+..........................G......M
+..........................G......M
+=!======........=/=.......G......M
+MMMMMMMM,,,,,,,=SSS=,,,,,,G====!=M
+MMMMMMMMPPPPPPPSSSSSPPPPPPMMMMMMMM

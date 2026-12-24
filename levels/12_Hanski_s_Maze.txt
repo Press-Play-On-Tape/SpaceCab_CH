@@ -1,0 +1,31 @@
+name: Hanski's Maze
+cab: 24, 21
+fuel: 200
+fares: 1
+gate: 0
+customers: LR
+
+BBBBBBBBBBBBBBBBBBBGGGGG
+B......B...............B
+B......B...............B
+B......B.!....!........B
+B......BPPPPPPPP.......B
+BPPP...B^^^^^^^^^^^....B
+B......B...............B
+B......B...............B
+B......B...............B
+B...PPPB...............B
+B......B...............B
+B......B....vvvvvvvvvvvB
+B......B....^^^^^^^^^^^B
+B......B...............B
+BBB...PB...............B
+B......B...............B
+B......B...............B
+B......Bvvvvvvvvvvv....B
+B...PPPB^^^^^^^^^^.....B
+B......B...............B
+B......B...............B
+B......................B
+B...........vvvvvvvvvvvB
+BBBBBBBBBBBBBBBBBBBBBBBB

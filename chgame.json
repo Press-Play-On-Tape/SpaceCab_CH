@@ -1,0 +1,27 @@
+{
+  "id": "spacecab",
+  "title": "SPACE CAB",
+  "author": "Press Play On Tape",
+  "version": "1.0.0",
+  "description": "Fly your cab around 12 worlds, picking up customers and landing them at their signs before the fare runs down. Mind your fuel, lower your landing gear, and don't squash anyone! With a level editor.",
+  "genre": "Action",
+  "cartImage": "docs/cart.png",
+  "buttons": [
+    {
+      "control": "LEFT / RIGHT",
+      "action": "Steer (with the landing gear up)"
+    },
+    {
+      "control": "A",
+      "action": "Thrust; confirm"
+    },
+    {
+      "control": "B",
+      "action": "Landing gear up / down; back"
+    },
+    {
+      "control": "START",
+      "action": "Pause; on the title, sound and music (hold 3 s: back to the game menu)"
+    }
+  ]
+}

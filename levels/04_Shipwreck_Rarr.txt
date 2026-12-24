@@ -1,0 +1,22 @@
+name: Shipwreck Rarr
+cab: 154, 85
+fuel: 200
+fares: 4
+gate: 400
+customers: LRLL
+
+RSRSRSRSRSRSRSRSRSRSRSRSRSRSRSGGGS
+.............................S...S
+.............................S...S
+.............................SGGGS
+..............R...................
+.==F=.........R=!==...............
+.MMMM.........RRRRR...............
+.........===!=R^^^^...............
+.........RRRRRR...................
+.........^^^^^R...................
+..............R................/..
+R===!=========R=!==========R...S..
+~RBBBBBBBBBBBBRBBBBBBBBBBBR~~~~S~~
+~~RRRRRRRRRRRRRRRRRRRRRRRR~~~~~S~~
+vvvRRRRRRRRRRRRRRRRRRRRRRvvvvvvSvv

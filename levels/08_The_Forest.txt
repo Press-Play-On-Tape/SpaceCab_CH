@@ -1,0 +1,22 @@
+name: The Forest
+cab: 194, 101
+fuel: 200
+fares: 4
+gate: 0
+customers: LRLR
+
+MMMMMMMMMGGGGMMMMMMMMMMMMMMMMMMMMM
+...............................,..
+..............................,R..
+.....,.........,..............PR,,
+.....P.........R,..............RPP
+.....R,,.......RP.........,,,,!R..
+...,,RPP.....,,R,,,.......PPPPPR..
+...PPR.......PPRPPP............R..
+.....R.........R...............R,,
+.....R!,,,..,,,R............,F,RPP
+.,,,!RPPPP..PPPR!,,,,.......PPPR..
+.PPPPR.........RPPPPP..........R..
+.....R.........R...............R..
+,,,,,R,,,,,,,,,R,,,,,,,,,,,,,,,R,,
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM

@@ -1,0 +1,22 @@
+name: Underground
+cab: 160, 21
+fuel: 200
+fares: 3
+gate: 500
+customers: LLLLLL
+
+MMMMMMMMMMMMMMMGGGMMMMMMMMMMMMMMMM
+..................................
+..................................
+,,,,!,,,,,,,,,.....,,,,,,!,,...,,,
+PPPPPPPPPPPPPP.....PPPPPPPPP~~~PPP
+RRRRRRRRRRRRRR.....RRRRRRRRRRRRRRR
+R....G.............RRRRRR........R
+R....G...........................R
+R....G....==/=.............,,....R
+R,!,,R....SSSS.............RR....R
+RRRRRR,...........,...,,!,,RR....R
+RRRRRRR...........R...RRRRRRR....R
+RRRRRRR...........R.F.RRRRRRR....R
+RRRRRRR,,,,,!,,,,,RMMMRRRRRRR,!,,R
+RRRRRRRRRRRRRRRRRRRMMMRRRRRRRRRRRR
